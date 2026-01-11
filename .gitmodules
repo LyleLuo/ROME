@@ -1,0 +1,6 @@
+[submodule "modules/metis"]
+	path = modules/metis
+	url = https://github.com/scivision/metis
+[submodule "modules/scotch"]
+	path = modules/scotch
+	url = https://gitlab.inria.fr/scotch/scotch.git
