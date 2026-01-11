@@ -14,6 +14,8 @@ We have tested our project on a server equipped with NVIDIA RTX 4090 (Ada Lovela
 
 - Ubuntu 20.04
 - CUDA >= 12.0
+- flex (2.6.4)
+- Bison (3.5.1)
 
 
 
