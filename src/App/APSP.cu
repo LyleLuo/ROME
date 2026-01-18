@@ -38,8 +38,8 @@ int main(int argc, char* argv[]){
 
     APSP(csr, result, buffer);
 
-    // printf("Checking result...\n");
-    // CheckResult(csr, result, buffer);
+    printf("Checking result...\n");
+    CheckResult(csr, result, buffer);
 
     if(!StringFunc::Instance().StrCmp(argv[2], "ignore")){
         std::ofstream reportFile;
